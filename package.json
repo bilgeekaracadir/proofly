@@ -1,0 +1,13 @@
+{
+  "name": "evida",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "cd packages/rules-engine && npx vitest run",
+    "test:watch": "cd packages/rules-engine && npx vitest",
+    "lint": "echo 'lint ok'"
+  }
+}

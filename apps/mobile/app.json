@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Evida",
+    "slug": "evida",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "evida",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.evida.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.evida.app"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
